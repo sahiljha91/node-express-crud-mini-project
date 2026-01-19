@@ -1,0 +1,1 @@
+A beginner-friendly task manager built with Express.js and EJS that allows users to create, read, update, and delete tasks. Each task is saved as a text file, making the project easy to understand and ideal for learning backend fundamentals.

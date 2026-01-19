@@ -1,0 +1,182 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  padding: 40px;
+  color: #333;
+}
+
+/* ===== COMMON CONTAINERS ===== */
+.main, .main2, .main3 {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* ===== HOME LINK ===== */
+.home {
+  display: inline-block;
+  margin-bottom: 20px;
+  text-decoration: none;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.home:hover {
+  text-decoration: underline;
+}
+
+/* ===== FORM ===== */
+.form {
+  margin-bottom: 30px;
+}
+
+.form form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.block {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.block:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.mt-2 {
+  padding: 12px 18px;
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mt-2:hover {
+  background: #5563d9;
+}
+
+/* ===== TASK LIST ===== */
+.card {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.task {
+  background: #f7f8ff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.task:hover {
+  transform: translateY(-4px);
+}
+
+.task h1 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #333;
+  word-break: break-word;
+}
+
+/* ===== LINKS ===== */
+.link {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.link a {
+  flex: 1;
+  text-align: center;
+  padding: 6px 8px;
+  font-size: 13px;
+  text-decoration: none;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.link a:nth-child(1) {
+  background: #22c55e;
+}
+
+.link a:nth-child(2) {
+  background: #f59e0b;
+}
+
+.link a:nth-child(3) {
+  background: #ef4444;
+}
+
+.link a:hover {
+  opacity: 0.85;
+}
+
+/* ===== SHOW PAGE ===== */
+.main2 h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.main2 p {
+  background: #f1f5ff;
+  padding: 18px;
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ===== EDIT PAGE ===== */
+.main3 form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.clock {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn {
+  padding: 12px 18px;
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #5563d9;
+}
+
+/* ===== EMPTY STATE ===== */
+h3 {
+  text-align: center;
+  color: #666;
+}
